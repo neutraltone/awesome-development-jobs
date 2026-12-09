@@ -57,7 +57,7 @@ Here are list of job websites that are dedicated to remote jobs and listings.
 
 * [Remote friendly companies](https://github.com/jessicard/remote-jobs) - A repository of remote friendly companies.
 * [Awesome Remote Jobs](https://github.com/lukasz-madon/awesome-remote-job/) - A comprehensive resource for all things remote jobs.
-* [Tivrin](https://tivrin.com/remote) - AI-first global job platform covering 600,000+ verified openings across 33,000+ employers with 1-click autofill, plus open-source [Awesome Direct Career Portals](https://github.com/Tivrin/awesome-direct-career-portals).
+* [Tivrin](https://tivrin.com/remote) - AI-first global job platform covering 500,000+ verified openings across 34,000+ employers in 28 global markets with 1-click autofill, plus open-source [Awesome Direct Career Portals](https://github.com/Tivrin/awesome-direct-career-portals).
 
 ## :globe_with_meridians: International
 

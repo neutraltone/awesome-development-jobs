@@ -29,6 +29,7 @@ Before getting started it is recommended that you brush up on the front end inte
 
 Here are list of job websites that are dedicated to remote jobs and listings.
 
+* [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
 * [4 day week](https://4dayweek.io/)
 * [Career Vault](https://www.careervault.io/)
 * [Flexjobs](https://www.flexjobs.com/)
